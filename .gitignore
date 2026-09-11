@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Uploaded documents
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment files
+.env
+*.env
+!.env.example
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
